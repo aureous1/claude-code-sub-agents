@@ -97,6 +97,7 @@ Agents are now organized into logical categories for easier navigation:
 ### 🎭 Meta-Orchestration
 
 - **[agent-organizer](agent-organizer.md)** - Master orchestrator for complex, multi-agent tasks. Analyzes project requirements, assembles optimal agent teams, and manages collaborative workflows for comprehensive project execution.
+- **[context-manager](context-manager.md)** - Central project-context keeper: maintains a real-time map of the project's structure and purpose so all agents share an accurate understanding of the codebase.
 
 **Key Capabilities:**
 
@@ -223,6 +224,8 @@ For complex projects requiring multi-agent coordination, you can enable the disp
 # Copy CLAUDE.md to your PROJECT root directory (recommended)
 cp /path/to/agents/CLAUDE.md /path/to/your/project/CLAUDE.md
 ```
+
+The protocol itself: [CLAUDE.md](CLAUDE.md).
 
 **⚠️ Project-Scope Recommendation:**
 

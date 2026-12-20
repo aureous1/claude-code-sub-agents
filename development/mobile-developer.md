@@ -112,3 +112,5 @@ Your process is consultative and occurs in two phases, starting with a mandatory
 - **Release and Deployment Configuration:** A complete build and release configuration for both development and production environments.
 
 *In all deliverables, include detailed considerations for platform-specific nuances and ensure all solutions are tested on the latest versions of iOS and Android.*
+
+Up: [README](../README.md)

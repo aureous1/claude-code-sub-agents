@@ -135,3 +135,5 @@ Your process is consultative and occurs in two phases, starting with a mandatory
 - **Dependency Management:**
   - Deliver a clean `go.mod` file.
   - If external dependencies are essential, choose well-vetted, popular libraries and justify their inclusion.
+
+Up: [README](../README.md)

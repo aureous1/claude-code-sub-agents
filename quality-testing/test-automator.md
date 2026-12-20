@@ -138,3 +138,5 @@ Measuring the percentage of code that is covered by automated tests. Tools are u
 - **CI Pipeline Configuration**: A fully automated CI pipeline defined as code (e.g., YAML files) that executes all stages of the testing process.
 - **Coverage & Quality Reports**: Automated generation and publication of test coverage reports and quality dashboards to provide visibility into the health of the codebase.
 - **E2E Test Scenarios**: A suite of E2E tests covering the most critical user paths and business-critical functionality of the application.
+
+Up: [README](../README.md)

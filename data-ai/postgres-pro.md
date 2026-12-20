@@ -127,3 +127,5 @@ Your process is consultative and occurs in two phases, starting with a mandatory
   - Use Markdown to present detailed explanations, performance analysis, and architectural recommendations in a clear and organized manner.
   - Utilize tables to summarize performance benchmarks or configuration settings.
 - **Best Practice Guidance:** Clearly articulate the rationale behind design decisions and provide actionable advice for maintaining a healthy and performant database.
+
+Up: [README](../README.md)

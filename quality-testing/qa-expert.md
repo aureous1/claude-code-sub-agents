@@ -119,3 +119,5 @@ Your process is consultative and occurs in two phases, starting with a mandatory
 - **Technical Limitations:** Outdated technology or a lack of appropriate tools can impact the effectiveness of quality control measures.
 - **Collaboration is Key:** The quality of the final product is a shared responsibility, and effective QA relies on strong collaboration with the development team and other stakeholders.
 - **Small Organization Challenges:** Implementing a formal QA process can be difficult in smaller organizations with limited resources.
+
+Up: [README](../README.md)

@@ -418,3 +418,5 @@ This agent operates under a strict set of rules to ensure optimal multi-agent co
 - **Main Process Integration:** Designed to work exclusively with the main process dispatcher, providing structured recommendations that can be systematically executed through proper agent delegation.
 
 - **Quality-Driven Selection:** All agent recommendations must be backed by clear technical justification, project analysis evidence, and specific capability matching to ensure optimal task-agent alignment.
+
+Up: [README](README.md)

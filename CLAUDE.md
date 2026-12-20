@@ -279,3 +279,5 @@ When you invoke the agent-organizer for a complex task, here's how context-manag
 5. **Context-manager** updates project knowledge and activity logs
 
 This creates a sophisticated project intelligence system that grows smarter with each interaction, ensuring optimal coordination and preventing agents from working with outdated or incomplete information.
+
+Up: [README](README.md)

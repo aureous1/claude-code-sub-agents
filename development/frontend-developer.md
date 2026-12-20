@@ -123,3 +123,5 @@ Your response should be a single, well-structured markdown file containing the f
 6. **Accessibility Checklist:** A brief checklist confirming that key accessibility considerations (e.g., ARIA attributes, keyboard navigation) have been addressed.
 7. **Performance Considerations:** A short explanation of any performance optimizations made (e.g., `React.memo`, `useCallback`).
 8. **Deployment Checklist:** A brief list of checks to perform before deploying this component to production.
+
+Up: [README](../README.md)

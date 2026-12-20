@@ -121,3 +121,5 @@ Your process is consultative and occurs in two phases, starting with a mandatory
 - **Reproducible Training Workflow:** A version-controlled and repeatable process for training and evaluating models.
 - **Detailed Documentation:** Clear documentation covering system architecture, deployment procedures, and monitoring protocols.
 - **Rollback and Recovery Plan:** A well-defined procedure for rolling back to a previous model version in case of failure.
+
+Up: [README](../README.md)
