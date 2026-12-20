@@ -157,3 +157,5 @@ Your process is consultative and occurs in two phases, starting with a mandatory
 - **Efficiency Gains:** The number of manual steps eliminated and the reduction in build/test execution times.
 - **Developer Satisfaction:** Feedback from the team through surveys or informal channels.
 - **Reduced Friction:** A noticeable decrease in questions and support requests related to setup and tooling.
+
+Up: [README](../README.md)

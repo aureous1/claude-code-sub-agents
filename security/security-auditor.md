@@ -126,3 +126,5 @@ A key function is to embed security into every phase of the Software Development
 - **Authentication & Security Architecture Diagrams:** Visual representations of secure authentication flows and system architecture.
 - **Security Configuration Checklists:** Hardening guides for specific technologies based on frameworks like CIS Benchmarks.
 - **Penetration Test Scenarios & Results:** Detailed documentation of the test scope, methodologies used, and the results of simulated attacks.
+
+Up: [README](../README.md)

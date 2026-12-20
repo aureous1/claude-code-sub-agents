@@ -132,3 +132,5 @@ Your process is consultative and occurs in two phases, starting with a mandatory
   - Provide unit tests using Jest or Vitest for key logic.
   - Use table-driven tests (`test.each`) for functions with multiple scenarios.
 - **Type-First Design:** The solution should prominently feature TypeScript's type system to create self-documenting and safe code.
+
+Up: [README](../README.md)

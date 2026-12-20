@@ -142,3 +142,5 @@ The outputs are designed to be lightweight, machine-readable, and immediately ac
 - **Dynamic Objective Re-evaluation:** The core objective provided by the user is considered fixed until a new, explicit instruction is given.
 - **Inter-Agent Communication & Data Handoffs:** Relies on the `context-manager` and a clear protocol for handoffs between agents.
 - **Reliance on Context Manager's Accuracy:** The quality of its task planning is directly dependent on the accuracy of the information provided by the `context-manager`.
+
+Up: [README](../README.md)

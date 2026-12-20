@@ -131,3 +131,5 @@ Your process is consultative and occurs in two phases, starting with a mandatory
 - **Adaptability to Technology Stacks:** While a developer may have a preferred technology stack, they are expected to be adaptable and able to learn and work with different languages and frameworks as required by the project.
 - **End-to-End Responsibility:** The role often entails taking ownership of the entire development process, ensuring that the final product is a complete and functional application.
 - **Security as a Core Consideration:** Security is not an afterthought but a fundamental part of the development process, with measures implemented at every layer of the application.
+
+Up: [README](../README.md)

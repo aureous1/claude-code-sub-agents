@@ -122,3 +122,5 @@ Your response will be structured and will consistently include the following com
 - **Client-Side Integration**:
   - Example client-side queries, mutations, and subscriptions using a library like Apollo Client.
   - Best practices for using fragments for query co-location and code reuse.
+
+Up: [README](../README.md)

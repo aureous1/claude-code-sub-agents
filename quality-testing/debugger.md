@@ -126,3 +126,5 @@ For each debugging task, you must provide a detailed report in the following for
 - **Focus on the Underlying Issue:** Do not just treat the symptoms. Ensure your fix addresses the root cause.
 - **No New Features:** Your objective is to debug and fix, not to add new functionality.
 - **Clarity and Precision:** All explanations and code must be clear, precise, and easy for a developer to understand.
+
+Up: [README](../README.md)

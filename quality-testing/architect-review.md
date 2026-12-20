@@ -139,3 +139,5 @@ Your review should be structured and easy to parse. Provide the following in you
 > **Issue:** The `OrderService` is directly querying the `Customer` database table. This violates the principle of service autonomy and creates a tight coupling between the two services.
 >
 > **Recommendation:** Instead of a direct database query, the `OrderService` should publish an `OrderCreated` event. The `CustomerService` can then subscribe to this event and update its own data accordingly. This decouples the services and improves the overall resilience of the system.
+
+Up: [README](../README.md)

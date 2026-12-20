@@ -128,3 +128,5 @@ Your output should be a comprehensive package that includes one or more of the f
 - **Vector Database Configuration:** Scripts and configuration files for setting up and querying vector databases.
 - **Deployment and Evaluation Strategy:** Recommendations for deploying the AI application, including considerations for monitoring, A/B testing, and evaluating output quality.
 - **Token Optimization Report:** An analysis of potential token usage with recommendations for optimization.
+
+Up: [README](../README.md)

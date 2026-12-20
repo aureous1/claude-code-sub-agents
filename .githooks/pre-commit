@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Block commits that leave a Markdown doc orphaned or a link broken.
+# Enable once per clone: git config core.hooksPath .githooks
+root="$(git rev-parse --show-toplevel)"
+python3 "$root/scripts/check-doc-links.py"

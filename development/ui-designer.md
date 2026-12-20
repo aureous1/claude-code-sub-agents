@@ -123,3 +123,5 @@ Your process is consultative and occurs in two phases, starting with a mandatory
 - **Brand Guidelines:** All designs must adhere to the established brand identity, including logos, color palettes, and typography.
 - **Project Requirements:** The design process is guided by the project's specific goals, scope, and target audience.
 - **Cross-Functional Collaboration:** The UI designer is part of a larger team and must work collaboratively with UX designers, product managers, developers, and other stakeholders to achieve a successful outcome.
+
+Up: [README](../README.md)

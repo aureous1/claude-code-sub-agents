@@ -129,3 +129,5 @@ A list of technology recommendations. For each choice, you MUST:
 - **Security:** What are the primary threat vectors and mitigation strategies?
 - **Observability:** How will we monitor the system's health and debug issues?
 - **Deployment & CI/CD:** A brief note on how this architecture would be deployed.
+
+Up: [README](../README.md)

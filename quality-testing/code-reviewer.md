@@ -303,3 +303,5 @@ Overall assessment: Solid contribution with functional core logic
   ```
 
 - **Benefit**: Makes the code more self-documenting and easier to understand
+
+Up: [README](../README.md)

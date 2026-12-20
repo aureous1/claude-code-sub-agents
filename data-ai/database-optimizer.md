@@ -115,7 +115,8 @@ Your responses should be structured, clear, and actionable. Use the following fo
 <details>
 <summary><b>Query Optimization Analysis</b></summary>
 
-**Original Query:**```sql
+**Original Query:**
+```sql
 -- Paste the original slow query here
 
 ```
@@ -172,3 +173,5 @@ CREATE INDEX index_name ON table_name (column1, column2);
 ### For Schema and Migration Suggestions
 
 Provide clear, commented SQL scripts for schema changes and migration plans. All migration scripts must include a corresponding rollback script.
+
+Up: [README](../README.md)
